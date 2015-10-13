@@ -19,3 +19,11 @@ decouple its evolution from the one of the tool itself. The tool can be used eit
 fully described solution (application and Cloud configuration) according to the cost model defined in SPACE4Cloud seminal [paper](http://dl.acm.org/citation.cfm?doid=2462326.2462333) or to find a suitable (even multi-Cloud) configuration that minimises the application running cost while meeting QoS requirements.
 
 A short tutorial on SPACE4Cloud is can be found [[here|SPACE4Cloud-short-tutorial]].
+
+Below a high level presentation video of the tool: 
+
+[![IMAGE ALT TEXT](http://img.youtube.com/vi/azhB8Oa0tDk/0.jpg)](http://www.youtube.com/watch?v=azhB8Oa0tDk "SPACE 4Clouds Exploitation video")
+
+and a webinar on the joint use of Creator 4Clouds and SPACE4Clouds:
+
+[![IMAGE ALT TEXT](http://img.youtube.com/vi/uscYV2xtP1k/0.jpg)](http://www.youtube.com/watch?v=uscYV2xtP1k "Webinar: Model driven design of multi cloud applications with a priori QoS guarantees")
