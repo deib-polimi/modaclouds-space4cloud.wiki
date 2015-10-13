@@ -19,7 +19,10 @@ MiC is a web application for social networking that allows the user to profile h
 
 After the registration process, the user can log in into the MiC portal and interact with her **Best Contacts** by writing and reading posts on the selected topics. Users can also change their interests refining their profiles; in this case the system reacts re-evaluating the similarity and updating the list of recommended contacts. The application comprises two components deployed on the same tier, a [**Frontend**](https://github.com/deib-polimi/mic-frontend) to process the incoming http requests and a [**Backend**](https://github.com/deib-polimi/mic-frontend) running a Mysql database to stores users’ profiles, messages, and best contacts lists.
 
-## Space4Cloud installation.
+## Space4Cloud installation
+Space4Cloud is implemented as an Eclipse plugin running atop Palladio Bench. It requires the installation of external libraries and solvers. 
+The reader can refer to this short installation [guide](https://github.com/deib-polimi/modaclouds-space4cloud#installation) to install it.
+Alternatively SPACE4Cloud, Creator 4Clouds, Eclipse, Palladio and all the other components have been dockerized and can be quickly installed following this [wiki](https://hub.docker.com/r/deibpolimi/modaclouds-designtime/).
 
 
 # Short usage tutorial
