@@ -29,26 +29,24 @@ Alternatively, SPACE4Cloud, Creator 4Clouds, Eclipse, Palladio and all the other
 ## Short usage tutorial
 Space 4Clouds can be used in two main ways: to analyse the application architecture modelled in Creator 4Clouds and derive performance metrics like CPU utilisation of resources used to host the application or Response Time of  the functionalities offered by the application to the user. Space 4Clouds can also be used to optimise the deployment of the application in the Cloud environment in order to minimise the cost of the infrastructure and guarantee QoS.
 
-h3. Application Assessment
+### Application Assessment
 
 The most basic functionality of Space4Cloud is to assess a fully specified application deployment in order to evaluate how the application  react to different working conditions. The first step toward this analysis is the specification of the models exported by Creator 4Clouds in the user interface (UI) of Space4Cloud. 
 To launch the Space4Cloud UI click on the cloud shaped in the top bar. 
 The UI will be shown with the "Model" tab selected. In this tab the user can load the five models representing the application in the PCM language. 
-!{width:500px}https://dev.modaclouds.eu/redmine/attachments/download/178/model_extension.PNG!
-
+![Model extension](https://github.com/deib-polimi/modaclouds-space4cloud/blob/master/images/tutorial/model_extension.PNG)
 The functionality tab allows to select the desired functionality, in this case the Assessment, and specify configuration files needed to connect to the database hosting performance characteristics of cloud resources and the performance model solver, e.g. [LINE](http://line-solver.sourceforge.net/). The tab also allows to select among the supported solvers, LINE and LQNS. If LINE is chosen then an optional Random Environment specification file can be loaded to take into consideration variability in the performance of cloud resources. 
 
-!{width:500px}https://dev.modaclouds.eu/redmine/attachments/download/177/functionality_assesment.PNG!
+![Functionality assessment](https://github.com/deib-polimi/modaclouds-space4cloud/blob/master/images/tutorial/functionality_assesment.PNG)
 
 When the assessment is completed a window with the performance results is shown. This window report three images, from top to bottom, they represent the number of VMs used to host each application tier, the expected average CPU utilisation for each tier and the expected average response time for each functionality modelled in the application. 
 Particular functionalities or tier can be selected with the menu on the right side of the window.
 
-!{width:500px}https://dev.modaclouds.eu/redmine/attachments/download/175/assesment.PNG!
+![Assessment](https://github.com/deib-polimi/modaclouds-space4cloud/blob/master/images/tutorial/assesment.PNG)
 
 The Details tab report the workload specified by the user and the expected availability of the application
 
-!{width:500px}https://dev.modaclouds.eu/redmine/attachments/download/176/assesment_details.PNG!
-
+![Assessment details](https://github.com/deib-polimi/modaclouds-space4cloud/blob/master/images/tutorial/assesment_details.PNG)
 ### Optimisation
 
 The main functionality of Space 4Cloud is the automated exploration of possible deployment alternatives in order to optimise the application deployment to minimise costs and guarantee QoS requirements. 
