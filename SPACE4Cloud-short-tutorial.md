@@ -19,6 +19,8 @@ MiC is a web application for social networking that allows the user to profile h
 
 After the registration process, the user can log in into the MiC portal and interact with her **Best Contacts** by writing and reading posts on the selected topics. Users can also change their interests refining their profiles; in this case the system reacts re-evaluating the similarity and updating the list of recommended contacts. The application comprises two components deployed on the same tier, a [**Frontend**](https://github.com/deib-polimi/mic-frontend) to process the incoming http requests and a [**Backend**](https://github.com/deib-polimi/mic-frontend) running a Mysql database to stores users’ profiles, messages, and best contacts lists.
 
-## Space 4Clouds
+## Space4Cloud installation.
 
+
+# Short usage tutorial
 Space 4Clouds can be used in two main ways: to analyse the application architecture modelled in Creator 4Clouds and derive performance metrics like CPU utilisation of resources used to host the application or Response Time of  the functionalities offered by the application to the user. Space 4Clouds can also be used to optimise the deployment of the application in the Cloud environment in order to minimise the cost of the infrastructure and guarantee QoS.
