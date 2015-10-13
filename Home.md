@@ -22,8 +22,8 @@ A short tutorial on SPACE4Cloud is can be found [[here|SPACE4Cloud-short-tutoria
 
 Below a high level presentation video of the tool: 
 
-[![IMAGE ALT TEXT](http://img.youtube.com/vi/azhB8Oa0tDk/0.jpg)](http://www.youtube.com/watch?v=azhB8Oa0tDk "SPACE 4Clouds Exploitation video")
+[![IMAGE ALT TEXT](http://img.youtube.com/vi/azhB8Oa0tDk/0.jpg)](http://www.youtube.com/watch?v=azhB8Oa0tDk "SPACE 4Clouds Exploitation video")!
 
 and a webinar on the joint use of Creator 4Clouds and SPACE4Clouds:
 
-[![IMAGE ALT TEXT](http://img.youtube.com/vi/uscYV2xtP1k/0.jpg)](http://www.youtube.com/watch?v=uscYV2xtP1k "Webinar: Model driven design of multi cloud applications with a priori QoS guarantees")
+[![IMAGE ALT TEXT](http://img.youtube.com/vi/uscYV2xtP1k/0.jpg)](http://www.youtube.com/watch?v=uscYV2xtP1k "Webinar: Model driven design of multi cloud applications with a priori QoS guarantees")!
