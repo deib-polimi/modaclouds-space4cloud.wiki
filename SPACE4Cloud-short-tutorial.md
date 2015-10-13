@@ -55,12 +55,10 @@ In order to exploit such functionality the user needs to load all the models dis
 
 This choice enables another tab of the Space 4Clouds UI. The Optimisation tab allows the user to specify some parameters that drive the search for possible solutions. The default values can be used for most of the situations but in some cases it might be useful to change these parameter to allow a broader exploration of possible configuration or to restrict it and reduce optimisation times. 
 
-!{width:500px}https://dev.modaclouds.eu/redmine/attachments/download/180/optimization.PNG!
+![Optimisation](https://github.com/deib-polimi/modaclouds-space4cloud/blob/master/images/tutorial/optimization.PNG)
 
 The progress of the optimisation are shown in the Optimisation window and summarised in three images. The leftmost image shows the total number of VM used to host each application tier for the entire day, the center image shows the daily cost of the solution in USD, the rightmost image shows the number of constraints violated by the solution under analysis.  
-
-!{width:500px}https://dev.modaclouds.eu/redmine/attachments/download/181/optimization_running.PNG!
+![Optimsation running](https://github.com/deib-polimi/modaclouds-space4cloud/blob/master/images/tutorial/optimization_running.PNG)
 
 Good candidate solutions, as well as the final solution, can be explored in more details by clicking on the Inspect Solution Button. The best solution window explorer shows the number of VMs used to host each tier of the application on each hour of the day, the cost of the solution and the size of the cloud resource chosen. In case of deployment on multiple clouds this information is reported for all the selected cloud providers. 
-
-!{width:500px}https://dev.modaclouds.eu/redmine/attachments/download/182/optimization_solution.PNG!
+![Optimisation solution](https://github.com/deib-polimi/modaclouds-space4cloud/blob/master/images/tutorial/optimization_solution.PNG)
