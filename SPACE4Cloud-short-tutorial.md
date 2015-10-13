@@ -1,5 +1,5 @@
 # SPACE4Cloud short tutorial
-h2. Objective of this tutorial 
+## Objective of this tutorial 
 
 Cloud Computing is assuming a relevant role in the ICT world, changing the way applications are designed, developed, and operated. 
 
