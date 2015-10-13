@@ -17,3 +17,5 @@ Users can specify the models defining the Cloud application using an intuitive g
 Information about the performance of the considered Cloud resources are kept in a SQL database to
 decouple its evolution from the one of the tool itself. The tool can be used either to evaluate the cost of a
 fully described solution (application and Cloud configuration) according to the cost model defined in SPACE4Cloud seminal [paper](http://dl.acm.org/citation.cfm?doid=2462326.2462333) or to find a suitable (even multi-Cloud) configuration that minimises the application running cost while meeting QoS requirements.
+
+A short tutorial on SPACE4Cloud is can be found [[here|SPACE4Cloud-short-tutorial]].
