@@ -22,8 +22,19 @@ After the registration process, the user can log in into the MiC portal and inte
 ## Space4Cloud installation
 Space4Cloud is implemented as an Eclipse plugin running atop Palladio Bench. It requires the installation of external libraries and solvers. 
 The reader can refer to this short installation [guide](https://github.com/deib-polimi/modaclouds-space4cloud#installation) to install it.
-Alternatively SPACE4Cloud, Creator 4Clouds, Eclipse, Palladio and all the other components have been dockerized and can be quickly installed following this [wiki](https://hub.docker.com/r/deibpolimi/modaclouds-designtime/).
+
+Alternatively, SPACE4Cloud, Creator 4Clouds, Eclipse, Palladio and all the other components have been dockerized and can be quickly installed following this [wiki](https://hub.docker.com/r/deibpolimi/modaclouds-designtime/).
 
 
-# Short usage tutorial
+## Short usage tutorial
 Space 4Clouds can be used in two main ways: to analyse the application architecture modelled in Creator 4Clouds and derive performance metrics like CPU utilisation of resources used to host the application or Response Time of  the functionalities offered by the application to the user. Space 4Clouds can also be used to optimise the deployment of the application in the Cloud environment in order to minimise the cost of the infrastructure and guarantee QoS.
+
+h3. Application Assessment
+
+The most basic functionality of Space 4Cloud is to assess a fully specified application deployment in order to evaluate how the application  react to different working conditions. 
+
+The first step toward this analysis is the specification of the models exported by Creator 4Cloud in the user interface (UI) of Space 4Cloud. 
+
+To launch the Space 4Cloud UI click on the cloud shaped [add icon] in the top bar. 
+
+The UI will be shown with the "Model" tab selected. In this tab the user can load the five models representing the application in the PCM language. 
