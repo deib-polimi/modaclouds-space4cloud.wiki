@@ -12,4 +12,9 @@ Creator 4Clouds seamlessly interfaces with SPACE 4Clouds, the tool this tutorial
 It allows software architects to analyse and optimise cloud applications during the early stages of design and implementation. Internally it employs performance models and and a metaheuristic engine to explore the space of cloud service alternatives seeking for the configuration that minimises the leasing costs of resources while meeting the QoS requirements. 
 
 These two tools, used together, represent a powerful Decision Support System at the service of the application designer, allowing him/her to make informed decisions and, ultimately, save time and money. 
-  
+
+## Case study: MiC Application
+
+MiC is a web application for social networking that allows the user to profile his/her topics of interest and to share them with similar users. Moreover, MiC identifies the most similar users in the network according to the registered users’ preferences. More specifically, during the registration process, the new user selects her topics of interest from a set of alternatives, providing a preference for each of them in the range 1 to 5. At the end of the registration, MiC calculates the Pearson coefficient based on the preferences expressed, identifies the users in the system with the most similar interests, and creates a list of contacts for the newcomer.
+
+After the registration process, the user can log in into the MiC portal and interact with her **Best Contacts** by writing and reading posts on the selected topics. Users can also change their interests refining their profiles; in this case the system reacts re-evaluating the similarity and updating the list of recommended contacts. The application comprises two components deployed on the same tier, a Frontend to process the incoming http requests and a Backend running a Mysql database to stores users’ profiles, messages, and best contacts lists.
